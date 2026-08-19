@@ -85,7 +85,7 @@ console.log(formData)
                 Close
               </button>
             </div>
-            <div className="bg-white p-6 rounded-lg shadow-lg">
+            <div className="bg-white p-6 ">
               <label
                 htmlFor="blog"
                 className="block text-sm font-medium text-gray-700 mb-2"
@@ -102,7 +102,7 @@ console.log(formData)
                 className="border w-full border-gray-300 rounded-md py-2 px-4 focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
-            <div className="bg-white p-6 rounded-lg shadow-lg">
+            <div className="bg-white p-6 ">
               <label
                 htmlFor="blogContent"
                 className="block text-sm font-medium text-gray-700 mb-2"
@@ -118,7 +118,7 @@ console.log(formData)
                 className="border w-full border-gray-300 rounded-md py-2 px-4 focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>
-            <div className="bg-white p-6 rounded-lg shadow-lg">
+            <div className="bg-white p-6 ">
               <label
                 htmlFor="author"
                 className="block text-sm font-medium text-gray-700 mb-2"
