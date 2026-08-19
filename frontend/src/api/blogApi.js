@@ -1,8 +1,8 @@
-const baseUrl = "http://localhost:5000/api/blog";
+const baseUrl = "https://blog-ryio.onrender.com/api/blog";
 const GetBlogs = async () => {
   try {
     const response = await fetch(`${baseUrl}/getBlogs`);
-    const data = response.json();
+    const data =await response.json();
     console.log(data);
     return data;
   } catch (error) {
